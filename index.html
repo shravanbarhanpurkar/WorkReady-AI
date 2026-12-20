@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>WorkReady AI | Request readiness</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="app.js"></script>
+</head>
+
+<body>
+    <header>
+        <div class="brand"><span class="mark">W</span><span>WorkReady <small>AI</small></span></div><span
+            class="badge">LOCAL STARTER</span>
+    </header>
+    <main>
+        <section class="intro">
+            <p class="eyebrow">REQUEST READINESS</p>
+            <h1>Make work ready to start.</h1>
+            <p>Capture a request, find what's missing and assemble a clear brief for your team.</p>
+        </section>
+        <div class="layout">
+            <section class="card" aria-labelledby="intake-title">
+                <div class="card-head">
+                    <div><span class="step">01 / INTAKE</span>
+                        <h2 id="intake-title">The request</h2>
+                    </div><button type="button" class="quiet" id="example">Load example</button>
+                </div>
+                <p class="hint">Fill in what you know. Leave unknown details blank and WorkReady will ask for them.</p>
+                <form id="request-form" novalidate>
+                    <label for="goal">Goal / request <span>What needs to happen and why?</span></label><textarea
+                        id="goal" rows="3"
+                        placeholder="e.g. Launch a customer feedback survey to understand onboarding friction"></textarea>
+                    <label for="deliverable">Deliverable <span>What should be produced?</span></label><input
+                        id="deliverable" placeholder="e.g. Survey and a summary of findings">
+                    <div class="two">
+                        <div><label for="owner">Owner <span>Who will do the work?</span></label><input id="owner"
+                                placeholder="Name or team"></div>
+                        <div><label for="deadline">Deadline <span>When is it needed?</span></label><input id="deadline"
+                                placeholder="Date or timeframe"></div>
+                    </div>
+                    <label for="criteria">Success criteria <span>How will you know it's done?</span></label><textarea
+                        id="criteria" rows="2"
+                        placeholder="e.g. At least 50 responses and three recommendations"></textarea>
+                    <label for="constraints">Constraints <span>Optional: budget, dependencies or
+                            boundaries</span></label><textarea id="constraints" rows="2"
+                        placeholder="e.g. Use the existing survey tool"></textarea>
+                    <div class="actions"><button type="submit">Check readiness <span
+                                aria-hidden="true">→</span></button><button type="reset" class="quiet">Clear</button>
+                    </div>
+                </form>
+            </section>
+            <section class="card output" aria-labelledby="review-title">
+                <div class="card-head">
+                    <div><span class="step">02 / REVIEW</span>
+                        <h2 id="review-title">Readiness review</h2>
+                    </div><span class="status" id="status">AWAITING REQUEST</span>
+                </div>
+                <div id="result" aria-live="polite">
+                    <div class="empty">
+                        <div class="empty-icon">✳</div>
+                        <h3>Clarity starts here</h3>
+                        <p>Check the request to see missing details or an execution-ready brief.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+        <p class="disclaimer">Starter prototype · Uses local field checks, not an AI model. No data is sent or saved.
+            Review every brief before use.</p>
+    </main>
+</body>
+
+</html>
